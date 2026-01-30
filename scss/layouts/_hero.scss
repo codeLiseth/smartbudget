@@ -1,0 +1,54 @@
+@use '../abstracts/variables' as abstracts;
+
+.hero {
+  min-height: 100vh;
+  padding-top: 6rem; // espacio para el navbar
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+  background:
+    radial-gradient(circle at top left, rgba(77, 163, 255, 0.15), transparent 60%),
+    linear-gradient(135deg, #0f1224, #1a1f3c);
+  color: white;
+
+  &__title {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.2rem;
+  }
+
+
+
+  &__text {
+    margin-top: 1rem;
+    opacity: 0.85;
+    font-size: 1.05rem;
+    margin-bottom: 2.5rem;
+  }
+
+  &__image img {
+    max-width: 85%;
+    margin-top: 2rem;
+    transform: translateY(20px);
+    filter: drop-shadow(0 25px 60px rgba(0, 0, 0, 0.6));
+  }
+
+  &__actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  &__content {
+    max-width: 520px;
+  }
+
+  &__title span {
+    color: abstracts.$color-secondary;
+    text-shadow: 0 0 18px rgba(77, 163, 255, 0.35);
+  }
+
+}

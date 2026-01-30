@@ -1,0 +1,16 @@
+{
+  "name": "smartbudget",
+  "version": "1.0.0",
+  "description": "Para el desarrollo de la interfaz web de SmartBudget se eligió la metodología\r BEM como sistema de organización de estilos CSS.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}

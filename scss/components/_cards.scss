@@ -1,0 +1,22 @@
+@use '../abstracts/variables' as abstracts;
+
+.feature-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  height: 100%;
+
+  &__title {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: abstracts.$color-primary;
+}
+    
+  &__text {
+    color: abstracts.$color-muted;
+  }
+
+}
+

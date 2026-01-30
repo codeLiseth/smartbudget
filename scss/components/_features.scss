@@ -1,0 +1,30 @@
+@use '../abstracts/variables' as abstracts;
+
+.features {
+  padding: 4rem 2rem;
+  background-color: abstracts.$color-light;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &__title {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2rem;
+    color: abstracts.$color-dark;
+  }
+
+  &__grid {
+    display: grid;
+    gap: 2rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .features__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

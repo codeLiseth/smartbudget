@@ -1,0 +1,39 @@
+@use '../abstracts/variables' as abstracts;
+
+.header {
+  background-color: abstracts.$color-light;
+  border-bottom: 1px solid #e5e7eb;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: abstracts.$color-primary;
+  }
+
+  &__nav {
+    display: none;
+    gap: 1.5rem;
+  }
+
+  &__link {
+    text-decoration: none;
+    color: abstracts.$color-dark;
+    font-weight: 500;
+  }
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .header__nav {
+    display: flex;
+  }
+}
