@@ -1,27 +1,64 @@
 # Metodología CSS – Proyecto SmartBudget
 
-## Metodología seleccionada: BEM (Block, Element, Modifier)
+# SmartBudget 
 
-Para el desarrollo de la interfaz web de SmartBudget se eligió la metodología
-BEM como sistema de organización de estilos CSS.
+Landing page responsive para la aplicación web **SmartBudget**, desarrollada como parte del módulo 
 
-### ¿Por qué BEM?
+**Desarrollo de la Interfaz de Usuario Web**.
 
-BEM permite una estructura clara, predecible y escalable del código CSS,
-facilitando el mantenimiento del proyecto a largo plazo. 
+El objetivo del proyecto es implementar una interfaz moderna, modular y escalable, respetando buenas prácticas de HTML, CSS y frameworks de front-end.
 
-### Aplicación en el proyecto
+---
 
-- **Block**: representa un componente principal e independiente  
-  Ejemplo: `hero`, `benefits`, `footer`
+## Tecnologías utilizadas
 
-- **Elementos**: partes internas del bloque que dependen de él  
-  Ejemplo: `hero__title`, `benefits__card`
+- **HTML5 semántico**
+- **SASS (SCSS)** con arquitectura **7-1**
+- **Metodología CSS BEM**
+- **Bootstrap 5**
+- **Flexbox y Grid**
+- **Git & GitHub**
 
-- **Modificadores**: variaciones visuales o de comportamiento  
-  Ejemplo: `hero__button--primary`, `cta__button--secondary`
+---
 
-Esta metodología permite que la interfaz pueda escalar hacia una aplicación
-completa sin generar dependencias innecesarias entre componentes.
+## Estructura del proyecto
 
-El proyecto utiliza la sintaxis moderna de Sass (@use y @forward), organizando los módulos mediante archivos índice por carpeta para mejorar la mantenibilidad
+smartbudget/
+│
+├── index.html
+├── assets/
+│ ├── css/
+│ │ ├── main.css
+│ │ └── bootstrap.min.css
+│ └── js/
+│   └── bootstrap.bundle.js
+│
+├── scss/
+│ ├── abstracts/
+│ ├── base/
+│ ├── components/
+│ ├── layouts/
+│ ├── pages/
+│ ├── themes/
+│ ├── vendors/
+│ └── main.scss
+│
+├── .gitignore
+└── README.md
+
+
+## Funcionalidades principales
+
+- Landing page con sección **Hero**, **Features** y **CTA**
+- Diseño responsive (desktop, tablet y mobile)
+- Navbar con menú hamburguesa usando Bootstrap
+- Integración de Bootstrap sin sobreescrituras innecesarias
+
+---
+
+## Responsive Design
+
+El sitio se adapta correctamente a:
+- Desktop
+- Tablet
+- Mobile
